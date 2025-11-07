@@ -1,0 +1,32 @@
+# Laravel & PHP
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/.env
+Homestead.yaml
+Homestead.json
+/.phpunit.result.cache
+
+# IDE & Editor Settings
+/.idea
+/.vscode
+
+# Composer & NPM logs
+composer.lock
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Custom vendor you mentioned
+/vendor/srmklive
+
+# Cache files
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*
